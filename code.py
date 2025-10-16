@@ -1,0 +1,1 @@
+print("hello") #here also working directory now we need to send this to staging area then local reposirry
