@@ -1,0 +1,6 @@
+just created an txt file here so just to check whetether working or not
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        example.txt
+ we will get like this means these files are in the working directory now we need to send it to staging area.
